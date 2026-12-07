@@ -8,6 +8,7 @@ import d3g from '../assets/images/projectsSS/3dg.png';
 import carw from '../assets/images/projectsSS/carsw.png';
 import ptw from '../assets/images/projectsSS/ptw.png';
 import ssmp from '../assets/images/projectsSS/ssmp.png';
+import iqama from '../assets/images/projectsSS/iqama.png';
 import { Link } from 'react-router-dom';
 const Projects = () => {
     return (
@@ -62,6 +63,24 @@ const Projects = () => {
                     <div className='hobby-cards-holder'>
                         <div className='hobby-card'>
                             <div className='production-img-container'>
+                                <img src={iqama} alt="design by drop img" />
+                            </div>
+                            <h4>
+                                iqama - إقامة
+                            </h4>
+                            <p>
+                                a Hotel booking website that targets tourists and travelers in Sudan, the website allows users to look for hotels in the area they heading to and see the available rooms and their prices.
+                            </p>
+                            <div className='production-buttons'>
+                                <a href="https://acs-iqama.vercel.app/.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
+                                <a href='https://github.com/249f/acs-hotel-booking-website'>See on GitHub</a>
+
+                            </div>
+
+
+                        </div>
+                        <div className='hobby-card'>
+                            <div className='production-img-container'>
                                 <img src={dbd} alt="design by drop img" />
                             </div>
                             <h4>
@@ -78,6 +97,8 @@ const Projects = () => {
 
 
                         </div>
+
+
                         {/*Second hobby card*/}
                         <div className='hobby-card'>
                             <div className='production-img-container'>
