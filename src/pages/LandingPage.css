@@ -225,6 +225,34 @@
     grid-column: span 2;
 }
 
+.projects-cta-holder {
+    display: flex;
+    justify-content: center;
+    padding: 18px 20px 8px;
+}
+
+.projects-cta {
+    display: inline-flex;
+    min-height: 46px;
+    padding: 0 24px;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid var(--btn-border);
+    border-radius: 24px;
+    color: var(--btn-text);
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.projects-cta:hover,
+.projects-cta:focus-visible {
+    background: var(--btn-hover-bg);
+    color: var(--btn-hover-text);
+    box-shadow: 0 4px 20px var(--card-hover-shadow);
+}
+
 .icon-holder {
     display: flex;
     justify-content: center;
