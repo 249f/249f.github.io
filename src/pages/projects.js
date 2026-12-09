@@ -59,7 +59,7 @@ const Projects = () => {
                     </div>
 
                     <h2>Hobby Projects :</h2>
-                    <p>these are projects I worked on through out my learning journey :</p>
+                    <p>these are projects I worked on through out my learning journey (please note that not all projects are optimized to work properly in mobile phones) :</p>
                     <div className='hobby-cards-holder'>
                         <div className='hobby-card'>
                             <div className='production-img-container'>
