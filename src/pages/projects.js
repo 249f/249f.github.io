@@ -59,7 +59,7 @@ const Projects = () => {
                     </div>
 
                     <h2>Hobby Projects :</h2>
-                    <p>these are projects I worked on through out my learning journey :</p>
+                    <p>these are projects I worked on through out my learning journey (please note that not all projects are optimized to work properly in mobile phones) :</p>
                     <div className='hobby-cards-holder'>
                         <div className='hobby-card'>
                             <div className='production-img-container'>
@@ -181,7 +181,7 @@ const Projects = () => {
                                 for this website i used pure HTML , CSS , JavaScript , i used a free API provided by the Course, work still in progress.
                             </p>
                             <div className='production-buttons'>
-                                <a href="https://simple-social-media-platform.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
+                                <a href="https://ss-mp.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
                                 <a href='https://github.com/249f/simple-social-media-platform'>See on GitHub</a>
 
                             </div>
