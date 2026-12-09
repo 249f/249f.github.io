@@ -14,7 +14,7 @@ const certificates = [
     },
     {
         title: 'EF SET English Certificate (C1 Advanced)',
-        description: 'EF SET certificate in English, it was a great certificate that helped me test my english skills, getting advanced c1 level in english, it was a great achievement as this test helped me a lot in my job hunting process',
+        description: 'Earned the EF SET English Certificate, achieving C2 Proficient in Reading and C1 Advanced in Listening. This assessment helped me accurately measure and improve my English proficiency.',
         image: EFSET,
         link: 'https://cert.efset.org/BUEkd3',
     },
