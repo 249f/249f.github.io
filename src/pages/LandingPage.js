@@ -1,5 +1,6 @@
 import React from 'react';
 import './LandingPage.css';
+import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar/Navbar';
 import HeroParticles from '../components/HeroParticles/HeroParticles';
 import MyPicture from '../assets/images/myPicture.webp';
@@ -99,7 +100,9 @@ const LandingPage = () => {
 
                 </div>
 
-
+                <div className="projects-cta-holder">
+                    <Link className="projects-cta" to="/projects">See All Projects</Link>
+                </div>
 
 
             </div>
