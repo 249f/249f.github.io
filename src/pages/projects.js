@@ -181,7 +181,7 @@ const Projects = () => {
                                 for this website i used pure HTML , CSS , JavaScript , i used a free API provided by the Course, work still in progress.
                             </p>
                             <div className='production-buttons'>
-                                <a href="https://simple-social-media-platform.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
+                                <a href="https://ss-mp.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
                                 <a href='https://github.com/249f/simple-social-media-platform'>See on GitHub</a>
 
                             </div>
