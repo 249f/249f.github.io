@@ -72,7 +72,7 @@ const Projects = () => {
                                 a Hotel booking website that targets tourists and travelers in Sudan, the website allows users to look for hotels in the area they heading to and see the available rooms and their prices.
                             </p>
                             <div className='production-buttons'>
-                                <a href="https://acs-iqama.vercel.app/.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
+                                <a href="https://acs-iqama.vercel.app" target='_blank' rel='noopener noreferrer'>Visit Website</a>
                                 <a href='https://github.com/249f/acs-hotel-booking-website'>See on GitHub</a>
 
                             </div>
