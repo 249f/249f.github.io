@@ -20,7 +20,7 @@ const LandingPage = () => {
                     <img src={MyPicture} alt="ali" />
                     <div className="hero-text">
                         <h1>ALi Abdellatif</h1>
-                        <p>Software Engineering Student with a real world hands-on experience</p>
+                        <p>Software Engineering Student with real-world, hands-on experience</p>
                         <button
                             className="hero-cta"
                             onClick={() => document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })}
