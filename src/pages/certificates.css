@@ -35,20 +35,22 @@
 /* ===== CERTIFICATES CARD GRID ===== */
 .certificates-cards-holder {
     margin-top: 30px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 50px;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    align-items: stretch;
+    gap: 30px;
     margin-bottom: 60px;
 }
 
 .certificate-card {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    flex-direction: column;
+    box-sizing: border-box;
     border: 2px solid var(--border-strong);
-    width: fit-content;
     border-radius: 20px;
     padding: 13px;
-    max-width: 40%;
-    min-width: 335px;
     background: var(--bg-card);
     backdrop-filter: blur(8px);
     transition: 0.4s ease;
@@ -61,16 +63,21 @@
 
 /* ===== IMAGE ===== */
 .certificate-img-container {
-    width: 100%;
+    width: 98%;
+    margin-inline: auto;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
     border-radius: 10px;
+    background: var(--bg-secondary);
 }
 
 .certificate-card img {
+    display: block;
     width: 100%;
+    height: 100%;
     border-radius: 10px;
     transition: 0.5s;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .certificate-card img:hover {
@@ -87,14 +94,15 @@
 .certificate-card p {
     color: var(--text-secondary);
     margin-top: 4px;
-    min-height: fit-content;
+    flex-grow: 1;
 }
 
 /* ===== BUTTON ===== */
 .certificate-buttons {
     display: flex;
     justify-content: center;
-    margin-top: 10px;
+    margin-top: auto;
+    padding-top: 10px;
 }
 
 .certificate-buttons a {
@@ -126,7 +134,6 @@
     }
 
     .certificate-card {
-        max-width: 100%;
         min-width: 0;
     }
 }

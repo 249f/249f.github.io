@@ -34,7 +34,9 @@
 }
 
 .production-card img {
+    display: block;
     width: 100%;
+    height: 100%;
     border-radius: 10px;
     transition: 0.5s;
     object-fit: cover;
@@ -48,8 +50,10 @@
 
 .production-img-container {
     width: 100%;
+    aspect-ratio: 2.02 / 1;
     overflow: hidden;
     border-radius: 10px;
+    background: var(--bg-secondary);
 }
 
 
