@@ -2,7 +2,6 @@ import React from 'react';
 import './LandingPage.css';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar/Navbar';
-import HeroParticles from '../components/HeroParticles/HeroParticles';
 import MyPicture from '../assets/images/myPicture.webp';
 import { SiAppwrite, SiCss, SiGithub, SiHtml5, SiJavascript, SiReact, SiVercel, SiNetlify, SiGit, SiWhatsapp, SiGmail, SiFacebook, SiX, SiDiscord, SiTelegram, SiInstagram, SiFigma, SiNextdotjs, SiSupabase, SiKalilinux, SiBootstrap } from '@icons-pack/react-simple-icons';
 import { FaLinkedin } from 'react-icons/fa';
@@ -20,7 +19,6 @@ const LandingPage = () => {
             <Navbar />
             {/*hero section*/}
             <div className="hero">
-                <HeroParticles />
                 <div className="hero-content">
                     <img src={MyPicture} alt="ali" className="scroll-reveal-scale" />
                     <div className="hero-text scroll-reveal">
