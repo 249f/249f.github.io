@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useState } from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import './PageLoader.css';
 
@@ -10,6 +10,7 @@ const PageLoader = () => {
     const [progress, setProgress] = useState(0);
     const [isLoading, setIsLoading] = useState(true);
     const [isExiting, setIsExiting] = useState(false);
+    const isExitingRef = useRef(false);
 
     useLayoutEffect(() => {
         let isActive = true;
@@ -20,6 +21,7 @@ const PageLoader = () => {
 
         setProgress(0);
         setIsLoading(true);
+        isExitingRef.current = false;
         setIsExiting(false);
 
         const finishLoading = () => {
@@ -41,6 +43,7 @@ const PageLoader = () => {
                 if (!isActive) return;
                 completionTimer = undefined;
                 setProgress(100);
+                isExitingRef.current = true;
                 setIsExiting(true);
                 exitTimer = window.setTimeout(() => {
                     if (isActive) setIsLoading(false);
@@ -58,9 +61,10 @@ const PageLoader = () => {
 
         const scanImages = () => {
             document.querySelectorAll('img').forEach(trackImage);
-            if ([...images].some((image) => !image.complete) && isExiting) {
+            if ([...images].some((image) => !image.complete) && isExitingRef.current) {
                 window.clearTimeout(exitTimer);
                 exitTimer = undefined;
+                isExitingRef.current = false;
                 setIsExiting(false);
             }
             finishLoading();
