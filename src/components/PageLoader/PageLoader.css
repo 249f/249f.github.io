@@ -1,0 +1,76 @@
+.page-loader {
+    position: fixed;
+    z-index: 20000;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    opacity: 1;
+    transition: opacity 0.28s ease;
+}
+
+.page-loader.is-exiting {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.page-loader-content {
+    width: min(320px, calc(100vw - 64px));
+}
+
+.page-loader-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.page-loader-label {
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.page-loader-percentage {
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.page-loader-track {
+    position: relative;
+    width: 100%;
+    height: 1px;
+    background: var(--border-color);
+}
+
+.page-loader-fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    height: 1px;
+    background: var(--text-primary);
+    transition: width 0.18s ease-out;
+}
+
+.page-loader-star {
+    position: absolute;
+    top: 50%;
+    width: 13px;
+    height: 13px;
+    background: var(--text-primary);
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+    filter: drop-shadow(0 0 3px var(--particle-glow)) drop-shadow(0 0 8px var(--particle-glow));
+    transform: translate(-50%, -50%);
+    transition: left 0.18s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-loader,
+    .page-loader-fill,
+    .page-loader-star {
+        transition-duration: 0.01ms;
+    }
+}
